@@ -1,6 +1,14 @@
 import { projects } from "@/data/projects";
 import { layout, tag, typography } from "@/styles/theme";
 
+// GitHub's language colors
+const languageColors: Record<string, string> = {
+  JavaScript: "#f1e05a",
+  Python: "#3572A5",
+  TypeScript: "#3178c6",
+  HTML: "#e34c26",
+};
+
 export default function Projects() {
   return (
     <section id="projects" className={layout.section}>
@@ -56,7 +64,18 @@ export default function Projects() {
               </div>
 
               <div className="mt-6 flex flex-wrap gap-5 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-muted-light">
-                <span>{project.language}</span>
+                {project.language.split(" / ").map((language) => (
+                  <span key={language} className="flex items-center gap-2">
+                    <span
+                      aria-hidden={true}
+                      className="h-2.5 w-2.5"
+                      style={{
+                        backgroundColor: languageColors[language] ?? "#8b8b8b",
+                      }}
+                    />
+                    {language}
+                  </span>
+                ))}
               </div>
             </article>
           ))}
