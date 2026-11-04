@@ -77,9 +77,11 @@ export default function Experience() {
                   </div>
                 </div>
 
-                <ul className={`mt-7 max-w-4xl space-y-3 ${typography.body}`}>
+                <ul
+                  className={`mt-7 max-w-4xl list-disc space-y-3 pl-5 ${typography.body}`}
+                >
                   {item.points.map((point) => (
-                    <li key={point} className="border-l border-border pl-4">
+                    <li key={point} className="pl-1">
                       {point}
                     </li>
                   ))}
