@@ -18,8 +18,8 @@ export default function ContactTerminal() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
-              <a href="mailto:han.ldg25@gmail.com" className={button.primary}>
-                Email Me
+              <a href="/contact" className={button.primary}>
+                Contact Me
               </a>
 
               <a
