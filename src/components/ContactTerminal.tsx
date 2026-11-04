@@ -13,8 +13,8 @@ export default function ContactTerminal() {
             </h2>
 
             <p className={`mt-5 ${typography.body}`}>
-              Want to connect about internships, software projects, data
-              science, or collaboration? Send me a message directly.
+              Hiring an ML, data science, or developer intern? I&apos;d love to
+              hear from you.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -47,8 +47,8 @@ export default function ContactTerminal() {
 
               <p className="mt-6 text-muted-light">$ status</p>
               <p className="text-foreground">
-                Open to internships in software development, data engineering,
-                data analysis, and full-stack development.
+                Open to machine learning, data science, and software engineering
+                internships. Graduating May 2027.
               </p>
             </div>
           </div>

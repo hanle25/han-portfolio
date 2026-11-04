@@ -14,7 +14,7 @@ export default function Toolkit() {
             </h2>
 
             <p className={`mt-5 ${typography.body}`}>
-              A snapshot of what I work with. Plenty more I would love to learn.
+              The tools I use most, with machine learning first.
             </p>
           </div>
 

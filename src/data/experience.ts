@@ -33,9 +33,9 @@ export const experience: Experience[] = [
         description:
         "Built an internal delivery planning tool that helps employees assign trucks to customers using distance, capacity, storage, and route constraints.",
         points: [
-        "Developed the frontend with React and the backend with Flask.",
-        "Designed PostgreSQL schemas for customers, vehicles, storages, and delivery records.",
         "Reduced truck assignment time by 70% through automated routing logic.",
+        "Designed PostgreSQL schemas for customers, vehicles, storages, and delivery records.",
+        "Developed the frontend with React and the backend with Flask.",
         ],
         tech: ["React", "Flask", "PostgreSQL", "SQLAlchemy", "REST API"],
     },

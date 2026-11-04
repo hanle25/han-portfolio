@@ -3,12 +3,12 @@ import { card, layout, tag, typography } from "@/styles/theme";
 
 const focusCards = [
   {
-    title: "Technical Core Focus",
-    text: "Full-stack development, data-driven tools, automation logic, database design, and practical business systems.",
+    title: "ML & Data Focus",
+    text: "Machine learning with PyTorch and scikit-learn, data analysis with pandas and NumPy, and clear visualizations with Matplotlib.",
   },
   {
-    title: "Project Direction",
-    text: "Building useful software that improves workflow efficiency, reduces manual planning, and makes data easier to use.",
+    title: "What I Build",
+    text: "Models and data tools that solve real problems, plus the apps and databases that put them in front of users.",
   },
 ];
 
@@ -20,13 +20,13 @@ export default function Experience() {
           <p className={typography.label}>Professional Timeline</p>
 
           <h2 className={typography.heading}>
-            Building systems from real problems to working products.
+            Turning data and real problems into working tools.
           </h2>
 
           <p className={`mt-8 ${typography.body}`}>
-            My experience connects full-stack development, data science,
-            automation, and student support. I focus on building tools that are
-            practical, clean, and useful for real users.
+            I&apos;ve built a delivery planning tool used by employees, designed
+            its database, and helped students learn Python and databases. Now
+            I&apos;m focused on machine learning.
           </p>
 
           <div className="mt-10 space-y-4">

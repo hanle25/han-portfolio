@@ -21,10 +21,6 @@ export default function Photography() {
               capturing clean, quiet, and meaningful moments.
             </p>
           </div>
-
-          <p className="font-mono text-xs font-bold uppercase tracking-[0.35em] text-muted-light">
-            Hover intensity level // 1.05x
-          </p>
         </div>
 
         <div className="columns-1 gap-8 space-y-8 md:columns-2 lg:columns-3">
