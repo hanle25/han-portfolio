@@ -25,38 +25,51 @@ export default function Projects() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-2">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <article
               key={project.title}
-              className="border border-border bg-card p-6 transition hover:bg-surface"
+              className={`flex flex-col gap-6 border border-border bg-card p-6 transition hover:bg-surface sm:flex-row ${
+                index === 0 ? "md:col-span-2" : ""
+              }`}
             >
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xl font-extrabold tracking-tight text-foreground hover:underline"
-              >
-                {project.title}
-              </a>
-
-              <p className={`mt-3 ${typography.body}`}>
-                {project.description}
-              </p>
-
-              <p className="mt-4 font-mono text-xs font-bold uppercase tracking-[0.15em] text-foreground">
-                {project.result}
-              </p>
-
-              <div className="mt-5 flex flex-wrap gap-2">
-                {project.tech.map((item) => (
-                  <span key={item} className={tag.base}>
-                    {item}
-                  </span>
-                ))}
+              <div className="shrink-0 sm:w-32">
+                <p className="text-5xl font-extrabold tracking-tight text-accent">
+                  {project.metric}
+                </p>
+                <p className={`mt-2 ${typography.label}`}>
+                  {project.metricLabel}
+                </p>
               </div>
 
-              <div className="mt-6 flex flex-wrap gap-5 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-muted-light">
-                <span>{project.language}</span>
+              <div>
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xl font-extrabold tracking-tight text-foreground hover:underline"
+                >
+                  {project.title}
+                </a>
+
+                <p className={`mt-3 ${typography.body}`}>
+                  {project.description}
+                </p>
+
+                <p className="mt-4 font-mono text-xs font-bold uppercase tracking-[0.15em] text-foreground">
+                  {project.result}
+                </p>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {project.tech.map((item) => (
+                    <span key={item} className={tag.base}>
+                      {item}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="mt-6 flex flex-wrap gap-5 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-muted-light">
+                  <span>{project.language}</span>
+                </div>
               </div>
             </article>
           ))}
