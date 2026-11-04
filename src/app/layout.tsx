@@ -13,10 +13,21 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Han Le | Data Science & ML Portfolio";
+const description =
+  "Han Le, Computer Information Systems student at Cal Poly Pomona (Data Science minor, May 2027) seeking machine learning, data science, and developer internships.";
+
 export const metadata: Metadata = {
-  title: "Han Le | Data Science & ML Portfolio",
-  description:
-    "Han Le, Computer Information Systems student at Cal Poly Pomona (Data Science minor, May 2027) seeking machine learning, data science, and developer internships.",
+  metadataBase: new URL("https://hanle.dev"),
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: "/",
+    siteName: "Han Le",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
