@@ -1,11 +1,5 @@
 import { button, layout, typography } from "@/styles/theme";
 
-const stats = [
-  { value: "95%", label: "MRI tumor classification accuracy" },
-  { value: "70%", label: "faster truck assignment" },
-  { value: "2027", label: "graduating in May" },
-];
-
 export default function Profile() {
   return (
     <section id="profile" className={`${layout.section} bg-crosshair`}>
@@ -59,19 +53,13 @@ export default function Profile() {
         </div>
 
         <aside className="border border-border bg-card p-5">
-          <div className="border border-border bg-surface p-6">
-            <p className={typography.label}>By the numbers</p>
-
-            <ul className="mt-4 divide-y divide-border">
-              {stats.map((stat) => (
-                <li key={stat.value} className="flex items-baseline gap-5 py-4">
-                  <span className="w-24 shrink-0 text-4xl font-extrabold tracking-tight text-accent">
-                    {stat.value}
-                  </span>
-                  <span className="text-sm text-muted">{stat.label}</span>
-                </li>
-              ))}
-            </ul>
+          <div
+            className="grid h-90 place-items-center overflow-hidden border border-border bg-surface"
+            aria-label="Han Le profile placeholder"
+          >
+            <span className="font-mono text-7xl font-extrabold tracking-tight text-foreground">
+              HL
+            </span>
           </div>
 
           <div className="mt-6 border-t border-border pt-6">
