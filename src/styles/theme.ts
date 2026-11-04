@@ -14,8 +14,8 @@ export const typography = {
     "text-4xl font-extrabold tracking-tight text-foreground md:text-5xl",
   subheading: "text-2xl font-extrabold tracking-tight text-foreground",
   cardTitle: "text-xl font-extrabold tracking-tight text-foreground",
-  body: "text-base leading-8 text-muted",
-  bodyLarge: "text-lg leading-8 text-muted",
+  body: "font-mono text-base leading-8 text-muted",
+  bodyLarge: "font-mono text-lg leading-8 text-muted",
   small: "font-mono text-[11px] uppercase tracking-[0.25em] text-muted-light",
 };
 
@@ -35,9 +35,9 @@ export const tag = {
 
 export const button = {
   primary:
-    "rounded-full bg-foreground px-7 py-3 text-sm font-bold text-background transition hover:opacity-80",
+    "bg-foreground px-7 py-3 text-sm font-bold text-background transition hover:opacity-80",
   secondary:
-    "rounded-full border border-border px-7 py-3 text-sm font-bold text-foreground transition hover:border-foreground",
+    "border border-border px-7 py-3 text-sm font-bold text-foreground transition hover:border-foreground",
   nav:
-    "rounded-full border border-border px-5 py-2 text-sm font-semibold text-foreground transition hover:border-foreground hover:bg-foreground hover:text-background",
+    "border border-border px-5 py-2 text-sm font-semibold text-foreground transition hover:border-foreground hover:bg-foreground hover:text-background",
 };
