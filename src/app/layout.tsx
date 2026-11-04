@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Han Le | Portfolio",
+  title: "Han Le | Data Science & ML Portfolio",
   description:
-    "Personal portfolio of Han Le, data scientist and developer. I turn data into apps and tools people actually use.",
+    "Han Le, Computer Information Systems student at Cal Poly Pomona (Data Science minor, May 2027) seeking machine learning, data science, and developer internships.",
 };
 
 export default function RootLayout({

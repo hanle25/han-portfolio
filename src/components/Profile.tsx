@@ -7,22 +7,24 @@ export default function Profile() {
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >
         <div className="border border-border bg-card p-8 md:p-10">
-          <p className={typography.label}>Introduction</p>
+          <p className={typography.label}>
+            Seeking ML / Data Science Internships
+          </p>
 
           <h1 className="mt-6 max-w-4xl text-5xl font-extrabold leading-[0.95] tracking-tight text-foreground md:text-7xl">
-            Hello, my name is Han.
+            Hi, I&apos;m Han Le.
           </h1>
 
           <p className={`mt-8 max-w-3xl ${typography.bodyLarge}`}>
-            My areas of interest include full-stack development, data science,
-            automation, and building practical tools that improve real business
-            workflows.
+            I&apos;m a Computer Information Systems student at Cal Poly Pomona
+            (Data Science minor, graduating May 2027) who builds machine
+            learning models and the software around them.
           </p>
 
           <p className={`mt-5 max-w-3xl ${typography.bodyLarge}`}>
-            With a detail-oriented focus, I enjoy creating simple but scalable
-            solutions that improve efficiency, usability, and data-driven
-            decision making.
+            Right now I&apos;m building an improved brain tumor MRI classifier
+            for my capstone. Before that, I built a delivery planning tool that
+            cut truck assignment time by 70%.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -33,6 +35,15 @@ export default function Profile() {
               className={button.primary}
             >
               Resume
+            </a>
+
+            <a
+              href="https://github.com/hanle25"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={button.secondary}
+            >
+              GitHub
             </a>
 
             <a href="/contact" className={button.secondary}>
@@ -62,7 +73,7 @@ export default function Profile() {
 
             <p className="mt-4 text-sm leading-7 text-muted">
               Computer Information Systems major, Data Science minor · Cal Poly
-              Pomona
+              Pomona · May 2027
             </p>
           </div>
         </aside>
