@@ -61,9 +61,9 @@ export default function Experience() {
 
                 <div className="flex flex-col justify-between gap-4 md:flex-row md:items-start">
                   <div>
-                    {item.type === "Education" && (
-                      <p className={`mb-2 ${typography.label}`}>Education</p>
-                    )}
+                    <p className={`mb-2 ${typography.label}`}>
+                      {item.type === "Education" ? "Education" : "Work"}
+                    </p>
 
                     <h3 className="text-2xl font-extrabold uppercase tracking-tight text-foreground">
                       {item.role}
