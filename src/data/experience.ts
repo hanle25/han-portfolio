@@ -72,6 +72,6 @@ export const experience: Experience[] = [
         points: [
         "Earned a C++ Programming certificate.",
         ],
-        tech: ["C++ Programming", "Calculus I", "Calculus II", "Calculus III", "Linear Algebra", "Differential Equations"],
+        tech: ["C++ Programming", "Calculus I", "Calculus II", "Calculus III", "Linear Algebra & Differential Equations"],
     },
 ];
