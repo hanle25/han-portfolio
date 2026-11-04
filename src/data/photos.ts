@@ -5,65 +5,86 @@ export type Photo = {
   description: string;
   date: string;
   category: string;
+  src: string;
+  alt: string;
   tall?: boolean;
+  position?: string;
 };
 
 export const photos: Photo[] = [
   {
     id: "shot-01",
-    title: "Campus View",
+    title: "Highway 1 Arch",
     number: "No. 01",
     description:
-      "Quiet late afternoon walking through campus and capturing calm architectural moments.",
-    date: "Nov 2023",
-    category: "Workspace",
+      "Driving through a stone gallery on Highway 1 as the Big Sur coast opens up ahead.",
+    date: "Apr 2026",
+    category: "Road Trip",
+    src: "/images/photography/highway1-arch.jpg",
+    alt: "A car driving through a stone arch on a coastal highway with the ocean and hills ahead",
+    position: "center 60%",
   },
   {
     id: "shot-02",
-    title: "City Towers",
+    title: "Lunch by the Bay",
     number: "No. 02",
     description:
-      "A vertical city view captured from below with strong lines and contrast.",
-    date: "May 2024",
-    category: "Travel",
+      "Diners on a terrace above Monterey Bay while a lone sailboat drifts past.",
+    date: "Apr 2026",
+    category: "Coast",
+    src: "/images/photography/monterey-diners.jpg",
+    alt: "People eating on an outdoor terrace above the ocean with a sailboat on the horizon",
     tall: true,
+    position: "20% center",
   },
   {
     id: "shot-03",
-    title: "Temple Ruins",
+    title: "Golden Gate in Fog",
     number: "No. 03",
     description:
-      "Standing near ancient architecture and observing texture, shape, and scale.",
-    date: "May 2024",
-    category: "Research",
+      "A cyclist locks up below the bridge as fog swallows the far tower.",
+    date: "Oct 2026",
+    category: "Travel",
+    src: "/images/photography/golden-gate-fog.jpg",
+    alt: "The Golden Gate Bridge fading into fog above a cyclist locking a bike",
     tall: true,
+    position: "40% center",
   },
   {
     id: "shot-04",
-    title: "Rocky Lake",
+    title: "Flower Vendor",
     number: "No. 04",
     description:
-      "A quiet outdoor scene focused on natural texture, water, and landscape.",
-    date: "Jun 2024",
-    category: "Nature",
+      "A street vendor sells flowers straight from her motorbike in Hanoi's Old Quarter.",
+    date: "Dec 2025",
+    category: "Street",
+    src: "/images/photography/hanoi-flower-bike.jpg",
+    alt: "A woman selling flowers from a motorbike piled with bouquets on a Hanoi street as a man walks past",
+    position: "center 70%",
   },
   {
     id: "shot-05",
-    title: "Parking Lot",
+    title: "Window Seat",
     number: "No. 05",
     description:
-      "Vehicles casting shadows across a quiet parking area under high clouds.",
-    date: "Sep 2023",
-    category: "Workspace",
+      "Two empty chairs and warm wood facing the bay from a Monterey hotel.",
+    date: "Apr 2026",
+    category: "Interior",
+    src: "/images/photography/hotel-window.jpg",
+    alt: "Two armchairs by a large window in a wood-paneled room overlooking the sea",
+    position: "center 65%",
   },
   {
     id: "shot-06",
-    title: "Street Building",
+    title: "Street Walk",
     number: "No. 06",
     description:
-      "A street architecture shot with strong perspective and urban framing.",
-    date: "May 2024",
+      "All-black streetstyle against a red brick block and a clear California sky.",
+    date: "Jan 2026",
     category: "Street",
+    src: "/images/photography/la-shoe-repair.jpg",
+    alt: "A person in black walking across a street toward a red shoe repair shop and a palm tree",
     tall: true,
+    position: "60% center",
   },
 ];

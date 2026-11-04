@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { photos } from "@/data/photos";
 import { layout } from "@/styles/theme";
 
@@ -34,14 +35,17 @@ export default function Photography() {
             >
               <div
                 className={`relative overflow-hidden bg-surface ${
-                  photo.tall ? "h-140" : "h-65"
+                  photo.tall ? "aspect-9/16" : "aspect-square"
                 }`}
               >
-                <div className="grid h-full place-items-center transition duration-700 group-hover:scale-105">
-                  <span className="font-mono text-6xl font-extrabold text-muted-light">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                </div>
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  className="object-cover transition duration-700 group-hover:scale-105"
+                  style={{ objectPosition: photo.position ?? "center" }}
+                />
 
                 <div className="absolute left-4 top-4 bg-background px-3 py-2 font-mono text-[10px] font-extrabold uppercase tracking-widest text-foreground">
                   Shot {String(index + 1).padStart(2, "0")}
