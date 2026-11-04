@@ -2,14 +2,11 @@ import Image from "next/image";
 import { photos } from "@/data/photos";
 import { layout } from "@/styles/theme";
 
-// On phones (single column) alternate square and tall photos.
-const squares = photos.filter((photo) => !photo.tall);
-const talls = photos.filter((photo) => photo.tall);
-const phoneOrder = new Map<string, number>();
-for (let i = 0, n = 0; i < Math.max(squares.length, talls.length); i++) {
-  if (squares[i]) phoneOrder.set(squares[i].id, n++);
-  if (talls[i]) phoneOrder.set(talls[i].id, n++);
-}
+// Desktop shows 3 columns filled row by row (photo 1, 2, 3 across the top),
+// so column c holds photos c, c + 3, ...
+const columns = [0, 1, 2].map((c) =>
+  photos.filter((_, index) => index % 3 === c),
+);
 
 export default function Photography() {
   return (
@@ -32,45 +29,53 @@ export default function Photography() {
           </div>
         </div>
 
-        <div className="flex flex-col space-y-8 md:block md:columns-2 md:gap-8 lg:columns-3">
-          {photos.map((photo) => (
-            <article
-              key={photo.id}
-              className="group mb-8 break-inside-avoid border border-border bg-card p-4 transition duration-500 hover:-translate-y-1 hover:bg-surface"
-              style={{ order: phoneOrder.get(photo.id) }}
-            >
-              <div
-                className={`relative overflow-hidden bg-surface ${
-                  photo.tall ? "aspect-9/16" : "aspect-square"
-                }`}
-              >
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                  className="object-cover transition duration-700 group-hover:scale-105"
-                  style={{ objectPosition: photo.position ?? "center" }}
-                />
-              </div>
+        {/* Below lg the column wrappers use display: contents, so the photos
+            form one list sorted back into 01-06 order with CSS order. */}
+        <div className="flex flex-col gap-8 lg:grid lg:grid-cols-3 lg:items-start">
+          {columns.map((column, c) => (
+            <div key={c} className="contents lg:flex lg:flex-col lg:gap-8">
+              {column.map((photo) => (
+                <article
+                  key={photo.id}
+                  className="group border border-border bg-card p-4 transition duration-500 hover:-translate-y-1 hover:bg-surface"
+                  style={{ order: photos.indexOf(photo) }}
+                >
+                  <div
+                    className={`relative overflow-hidden bg-surface ${
+                      photo.tall ? "aspect-9/16" : "aspect-square"
+                    }`}
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(min-width: 1024px) 33vw, 100vw"
+                      className="object-cover transition duration-700 group-hover:scale-105"
+                      style={{ objectPosition: photo.position ?? "center" }}
+                    />
+                  </div>
 
-              <div className="mt-6 flex items-start justify-between gap-4">
-                <h3 className="text-xl font-bold text-foreground">
-                  {photo.title}
-                </h3>
+                  <div className="mt-6 flex items-start justify-between gap-4">
+                    <h3 className="text-xl font-bold text-foreground">
+                      {photo.title}
+                    </h3>
 
-                <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-muted-light">
-                  {photo.number}
-                </p>
-              </div>
+                    <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-muted-light">
+                      {photo.number}
+                    </p>
+                  </div>
 
-              <p className="mt-4 leading-7 text-muted">{photo.description}</p>
+                  <p className="mt-4 leading-7 text-muted">
+                    {photo.description}
+                  </p>
 
-              <div className="mt-6 flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.25em] text-muted-light">
-                <span>Calendar // {photo.date}</span>
-                <span>{photo.category}</span>
-              </div>
-            </article>
+                  <div className="mt-6 flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.25em] text-muted-light">
+                    <span>Calendar // {photo.date}</span>
+                    <span>{photo.category}</span>
+                  </div>
+                </article>
+              ))}
+            </div>
           ))}
         </div>
       </div>

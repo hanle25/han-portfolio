@@ -11,6 +11,8 @@ export type Photo = {
   position?: string;
 };
 
+// Order is left-to-right by row on desktop (3 columns) and alternates
+// square/tall so phones also read 01 to 06 in sequence.
 export const photos: Photo[] = [
   {
     id: "shot-01",
@@ -26,21 +28,8 @@ export const photos: Photo[] = [
   },
   {
     id: "shot-02",
-    title: "Lunch by the Bay",
-    number: "No. 02",
-    description:
-      "Diners on a terrace above Monterey Bay while a lone sailboat drifts past.",
-    date: "Apr 2026",
-    category: "Coast",
-    src: "/images/photography/monterey-diners.jpg",
-    alt: "People eating on an outdoor terrace above the ocean with a sailboat on the horizon",
-    tall: true,
-    position: "20% center",
-  },
-  {
-    id: "shot-03",
     title: "Golden Gate in Fog",
-    number: "No. 03",
+    number: "No. 02",
     description:
       "A cyclist locks up below the bridge as fog swallows the far tower.",
     date: "Oct 2026",
@@ -51,21 +40,9 @@ export const photos: Photo[] = [
     position: "40% center",
   },
   {
-    id: "shot-04",
-    title: "Flower Vendor",
-    number: "No. 04",
-    description:
-      "A street vendor sells flowers straight from her motorbike in Hanoi's Old Quarter.",
-    date: "Dec 2025",
-    category: "Street",
-    src: "/images/photography/hanoi-flower-bike.jpg",
-    alt: "A woman selling flowers from a motorbike piled with bouquets on a Hanoi street as a man walks past",
-    position: "center 70%",
-  },
-  {
-    id: "shot-05",
+    id: "shot-03",
     title: "Window Seat",
-    number: "No. 05",
+    number: "No. 03",
     description:
       "Two empty chairs and warm wood facing the bay from a Monterey hotel.",
     date: "Apr 2026",
@@ -73,6 +50,31 @@ export const photos: Photo[] = [
     src: "/images/photography/hotel-window.jpg",
     alt: "Two armchairs by a large window in a wood-paneled room overlooking the sea",
     position: "center 65%",
+  },
+  {
+    id: "shot-04",
+    title: "Lunch by the Bay",
+    number: "No. 04",
+    description:
+      "Diners on a terrace above Monterey Bay while a lone sailboat drifts past.",
+    date: "Apr 2026",
+    category: "Coast",
+    src: "/images/photography/monterey-diners.jpg",
+    alt: "People eating on an outdoor terrace above the ocean with a sailboat on the horizon",
+    tall: true,
+    position: "20% center",
+  },
+  {
+    id: "shot-05",
+    title: "Flower Vendor",
+    number: "No. 05",
+    description:
+      "A street vendor sells flowers straight from her motorbike in Hanoi's Old Quarter.",
+    date: "Dec 2025",
+    category: "Street",
+    src: "/images/photography/hanoi-flower-bike.jpg",
+    alt: "A woman selling flowers from a motorbike piled with bouquets on a Hanoi street as a man walks past",
+    position: "center 70%",
   },
   {
     id: "shot-06",
