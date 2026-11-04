@@ -4,7 +4,7 @@ export type Photo = {
   number: string;
   description: string;
   date: string;
-  category: string;
+  location: string;
   src: string;
   alt: string;
   tall?: boolean;
@@ -21,7 +21,7 @@ export const photos: Photo[] = [
     description:
       "Driving through a stone gallery on Highway 1 as the Big Sur coast opens up ahead.",
     date: "Apr 2026",
-    category: "Road Trip",
+    location: "Big Sur, CA",
     src: "/images/photography/highway1-arch.jpg",
     alt: "A car driving through a stone arch on a coastal highway with the ocean and hills ahead",
     position: "center 60%",
@@ -33,7 +33,7 @@ export const photos: Photo[] = [
     description:
       "A cyclist locks up below the bridge as fog swallows the far tower.",
     date: "Oct 2026",
-    category: "Travel",
+    location: "San Francisco, CA",
     src: "/images/photography/golden-gate-fog.jpg",
     alt: "The Golden Gate Bridge fading into fog above a cyclist locking a bike",
     tall: true,
@@ -46,7 +46,7 @@ export const photos: Photo[] = [
     description:
       "Two empty chairs and warm wood facing the bay from a Monterey hotel.",
     date: "Apr 2026",
-    category: "Interior",
+    location: "Monterey, CA",
     src: "/images/photography/hotel-window.jpg",
     alt: "Two armchairs by a large window in a wood-paneled room overlooking the sea",
     position: "center 65%",
@@ -58,7 +58,7 @@ export const photos: Photo[] = [
     description:
       "Diners on a terrace above Monterey Bay while a lone sailboat drifts past.",
     date: "Apr 2026",
-    category: "Coast",
+    location: "Monterey, CA",
     src: "/images/photography/monterey-diners.jpg",
     alt: "People eating on an outdoor terrace above the ocean with a sailboat on the horizon",
     tall: true,
@@ -71,7 +71,7 @@ export const photos: Photo[] = [
     description:
       "A street vendor sells flowers straight from her motorbike in Hanoi's Old Quarter.",
     date: "Dec 2025",
-    category: "Street",
+    location: "Hanoi, Vietnam",
     src: "/images/photography/hanoi-flower-bike.jpg",
     alt: "A woman selling flowers from a motorbike piled with bouquets on a Hanoi street as a man walks past",
     position: "center 70%",
@@ -83,7 +83,7 @@ export const photos: Photo[] = [
     description:
       "All-black streetstyle against a red brick block and a clear California sky.",
     date: "Jan 2026",
-    category: "Street",
+    location: "Los Angeles, CA",
     src: "/images/photography/la-shoe-repair.jpg",
     alt: "A person in black walking across a street toward a red shoe repair shop and a palm tree",
     tall: true,

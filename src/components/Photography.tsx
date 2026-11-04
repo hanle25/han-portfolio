@@ -70,8 +70,8 @@ export default function Photography() {
                   </p>
 
                   <div className="mt-6 flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.25em] text-muted-light">
-                    <span>Calendar // {photo.date}</span>
-                    <span>{photo.category}</span>
+                    <span>{photo.date}</span>
+                    <span>{photo.location}</span>
                   </div>
                 </article>
               ))}
