@@ -59,6 +59,11 @@ export default function Profile() {
             <p className="mt-4 text-sm leading-7 text-muted">
               I turn data into apps and tools people actually use.
             </p>
+
+            <p className="mt-4 text-sm leading-7 text-muted">
+              Computer Information Systems major, Data Science minor · Cal Poly
+              Pomona
+            </p>
           </div>
         </aside>
       </div>
