@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { button } from "@/styles/theme";
 
 type NavLink = { label: string; href: string };
 
@@ -25,16 +24,16 @@ export default function MobileMenu({ links }: { links: NavLink[] }) {
     <div className="md:hidden">
       <button
         type="button"
-        className={button.nav}
+        className="-ml-3 p-3 text-foreground"
         onClick={() => setOpen((value) => !value)}
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={open ? "Close menu" : "Open menu"}
       >
         {open ? (
-          <X size={16} aria-hidden={true} />
+          <X size={16} strokeWidth={2.5} aria-hidden={true} />
         ) : (
-          <Menu size={16} aria-hidden={true} />
+          <Menu size={16} strokeWidth={2.5} aria-hidden={true} />
         )}
       </button>
 
