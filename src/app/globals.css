@@ -9,7 +9,8 @@
   --card: #ffffff;
   --border: #e5e5e5;
   --muted: #666666;
-  --muted-light: #999999;
+  --muted-light: #6b6b6b;
+  --accent: #854d0e;
 }
 
 .dark {
@@ -19,7 +20,8 @@
   --card: #0f0f0f;
   --border: #262626;
   --muted: #a3a3a3;
-  --muted-light: #737373;
+  --muted-light: #8a8a8a;
+  --accent: #fde68a;
 }
 
 @theme inline {
@@ -30,6 +32,7 @@
   --color-border: var(--border);
   --color-muted: var(--muted);
   --color-muted-light: var(--muted-light);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -56,4 +59,9 @@ body {
 
 a {
   text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
