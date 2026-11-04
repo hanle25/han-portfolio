@@ -13,7 +13,7 @@ export const experience: Experience[] = [
         role: "Instructor Student Assistant",
         company: "Cal Poly Pomona — CIS Department",
         location: "Pomona, CA",
-        date: "Sept 2025 – May 2026",
+        date: "Sep 2025 – May 2026",
         type: "Student Assistant",
         points: [
         "Supported students and instructors with programming, database, and information systems course materials.",
