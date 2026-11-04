@@ -1,7 +1,6 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { button } from "@/styles/theme";
 import { Moon, Sun} from "lucide-react"
 
 export default function ThemeToggle() {
@@ -15,7 +14,7 @@ export default function ThemeToggle() {
   return (
     <button
       type="button"
-      className={button.nav}
+      className="-mr-3 p-3 text-foreground"
       onClick={toggleTheme}
       aria-label="Toggle color theme"
       title="Toggle color theme"

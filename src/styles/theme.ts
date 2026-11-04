@@ -38,6 +38,4 @@ export const button = {
     "bg-foreground px-7 py-3 text-sm font-bold text-background transition hover:opacity-80",
   secondary:
     "border border-border px-7 py-3 text-sm font-bold text-foreground transition hover:border-foreground",
-  nav:
-    "border border-border px-5 py-2 text-sm font-semibold text-foreground transition hover:border-foreground hover:bg-foreground hover:text-background",
 };
