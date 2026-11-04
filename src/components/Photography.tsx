@@ -2,6 +2,15 @@ import Image from "next/image";
 import { photos } from "@/data/photos";
 import { layout } from "@/styles/theme";
 
+// On phones (single column) alternate square and tall photos.
+const squares = photos.filter((photo) => !photo.tall);
+const talls = photos.filter((photo) => photo.tall);
+const phoneOrder = new Map<string, number>();
+for (let i = 0, n = 0; i < Math.max(squares.length, talls.length); i++) {
+  if (squares[i]) phoneOrder.set(squares[i].id, n++);
+  if (talls[i]) phoneOrder.set(talls[i].id, n++);
+}
+
 export default function Photography() {
   return (
     <section id="photography" className={layout.sectionAlt}>
@@ -23,11 +32,12 @@ export default function Photography() {
           </div>
         </div>
 
-        <div className="columns-1 gap-8 space-y-8 md:columns-2 lg:columns-3">
-          {photos.map((photo, index) => (
+        <div className="flex flex-col space-y-8 md:block md:columns-2 md:gap-8 lg:columns-3">
+          {photos.map((photo) => (
             <article
               key={photo.id}
               className="group mb-8 break-inside-avoid border border-border bg-card p-4 transition duration-500 hover:-translate-y-1 hover:bg-surface"
+              style={{ order: phoneOrder.get(photo.id) }}
             >
               <div
                 className={`relative overflow-hidden bg-surface ${
@@ -42,10 +52,6 @@ export default function Photography() {
                   className="object-cover transition duration-700 group-hover:scale-105"
                   style={{ objectPosition: photo.position ?? "center" }}
                 />
-
-                <div className="absolute left-4 top-4 bg-background px-3 py-2 font-mono text-[10px] font-extrabold uppercase tracking-widest text-foreground">
-                  Shot {String(index + 1).padStart(2, "0")}
-                </div>
               </div>
 
               <div className="mt-6 flex items-start justify-between gap-4">
