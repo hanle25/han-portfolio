@@ -20,10 +20,10 @@ export const projects: Project[] = [
   {
     title: "Truck Assignment Web App",
     description:
-      "Delivery planning tool built during my internship at Phat Thinh Vina. Assigns trucks to customers using distance, capacity, storage, and route constraints, with a React frontend, Flask API, and PostgreSQL database.",
+      "Delivery planning tool built during my internship at Phat Thinh Vina. Packs orders into trucks with bin packing under capacity limits and groups customers into routes by distance and detour, with a React frontend, Flask API, and PostgreSQL database.",
     result: "Cut truck assignment time by 70%",
-    tech: ["react", "flask", "postgresql", "sqlalchemy", "rest-api"],
-    language: "TypeScript / Python",
+    tech: ["react", "flask", "postgresql", "bin-packing", "route-optimization"],
+    language: "JavaScript / Python",
     github: "https://github.com/hanle25/PhatThinhVina",
   },
   {
