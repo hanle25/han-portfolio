@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MobileMenu from "./MobileMenu";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
@@ -32,6 +33,7 @@ export default function Navbar() {
         </div>
 
         <div className="flex items-center gap-3">
+          <MobileMenu links={navLinks} />
           <ThemeToggle />
         </div>
       </div>
