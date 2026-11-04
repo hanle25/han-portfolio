@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+  Source for public/resume.pdf (not served on the site). Keep it in sync
+  with the site's content. To rebuild the PDF, run from the project root:
+
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --no-pdf-header-footer --user-data-dir="$TMPDIR/resume-chrome" --print-to-pdf="$PWD/public/resume.pdf" "file://$PWD/resume/resume.html"
+
+  Check that the result is still one page.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Han Le - Resume</title>
+<style>
+  @page { size: Letter; margin: 0.4in 0.5in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.3pt; line-height: 1.24; color: #111; font-variant-ligatures: none; }
+  a { color: #111; text-decoration: none; }
+  h1 { font-size: 20pt; font-weight: 700; letter-spacing: -0.01em; text-align: center; }
+  .contact { text-align: center; margin-top: 3px; font-size: 9pt; color: #333; }
+  h2 { font-size: 10pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid #111; padding-bottom: 2px; margin: 8px 0 4px; }
+  .summary { margin-top: 2px; }
+  .entry { margin-bottom: 5px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .title { font-weight: 700; }
+  .sub { font-style: italic; }
+  .right { white-space: nowrap; text-align: right; }
+  ul { margin: 2px 0 0 15px; }
+  li { margin-bottom: 1px; }
+  .line { margin-top: 1px; }
+  .skills div { margin-bottom: 1px; }
+  .label { font-weight: 700; }
+</style>
+</head>
+<body>
+  <h1>Han Le</h1>
+  <p class="contact">Santa Ana, CA &nbsp;|&nbsp; <a href="mailto:han.ldg25@gmail.com">han.ldg25@gmail.com</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/hanl25">linkedin.com/in/hanl25</a> &nbsp;|&nbsp; <a href="https://github.com/hanle25">github.com/hanle25</a></p>
+
+  <h2>Summary</h2>
+  <p class="summary">Computer Information Systems student at Cal Poly Pomona (Data Science minor, graduating May 2027) who builds machine learning models and the software around them. Seeking machine learning, data science, and software engineering internships.</p>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="title">California State Polytechnic University, Pomona</span><span class="right">Pomona, CA</span></div>
+    <div class="row"><span class="sub">B.S. in Computer Information Systems, Minor in Data Science &nbsp;|&nbsp; GPA: 3.8</span><span class="right">Aug 2024 – May 2027 (Expected)</span></div>
+    <p class="line">Capstone: building an improved brain tumor MRI classifier (in progress).</p>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="title">Orange Coast College</span><span class="right">Costa Mesa, CA</span></div>
+    <div class="row"><span class="sub">A.S. in Computer Science, A.S. in Mathematics</span><span class="right">Jan 2022 – May 2024</span></div>
+    <p class="line">C++ Programming certificate. Coursework: C++ Programming, Calculus I, II, III, Linear Algebra &amp; Differential Equations.</p>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row"><span class="title">Cal Poly Pomona — CIS Department</span><span class="right">Pomona, CA</span></div>
+    <div class="row"><span class="sub">Instructor Student Assistant</span><span class="right">Sep 2025 – May 2026</span></div>
+    <ul>
+      <li>Supported students and instructors with programming, database, and information systems course materials.</li>
+      <li>Helped students understand Python, databases, and system concepts.</li>
+      <li>Assisted with course materials, troubleshooting, and student support.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="title">Phat Thinh Vina</span><span class="right">Ho Chi Minh City, Vietnam</span></div>
+    <div class="row"><span class="sub">Software Engineer Intern</span><span class="right">Apr 2025 – Sep 2025</span></div>
+    <ul>
+      <li>Built a truck assignment web app (React, Flask REST API, PostgreSQL) that helps employees assign trucks to customers.</li>
+      <li>Reduced truck assignment time by 70% by automating the assignment calculations.</li>
+      <li>Designed the load calculation: per-category space factors, first-fit-decreasing bin packing under truck capacity, and smallest-fit truck selection across 9 truck sizes.</li>
+      <li>Built distance-based route grouping (haversine): adds stops with a detour of 25% or less, or the nearest customer within 15 km, up to 2 customer stops and 2 warehouse pickups per truck.</li>
+      <li>Designed the PostgreSQL schema with SQLAlchemy models and migrations, and deployed the app on the office server with weekday auto-start and auto-stop.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="title">Student Innovation Idea Labs</span><span class="right">Pomona, CA</span></div>
+    <div class="row"><span class="sub">Technical Student Assistant</span><span class="right">Nov 2024 – May 2025</span></div>
+    <ul>
+      <li>Developed a Repetier account creation system using React, JavaScript, HTML, and CSS for 3D printing lab users.</li>
+      <li>Redesigned and optimized the SIIL website to improve accessibility and user experience.</li>
+      <li>Troubleshot technical issues with IT staff, helping maintain reliable lab operations.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="entry">
+    <div class="row"><span class="title">Brain Tumor MRI Classification</span><span class="right">Python, PyTorch</span></div>
+    <ul>
+      <li>Trained a ResNet18 convolutional neural network in PyTorch to classify brain MRI scans as glioma, meningioma, pituitary tumor, or no tumor.</li>
+      <li>95% accuracy; improved model in progress (capstone).</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="title">Truck Assignment Web App</span><span class="right">JavaScript, Python</span></div>
+    <ul>
+      <li>Delivery planning tool built during my internship at Phat Thinh Vina. Packs orders into trucks with bin packing under capacity limits and groups customers into routes by distance and detour, with a React frontend, Flask API, and PostgreSQL database.</li>
+      <li>Cut truck assignment time by 70%.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="title">Airport Ground Handling Simulation</span><span class="right">Python</span></div>
+    <ul>
+      <li>Randomized Python simulation of aircraft turnarounds: parallel ground-handling tasks, a 10% per-task disruption model, and priority-queue gate assignment across 10 gates, with turnaround analysis in pandas and Matplotlib. Based on published ground-handling research.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><span class="label">Machine Learning &amp; Data:</span> PyTorch, scikit-learn, NumPy, pandas, Matplotlib</div>
+    <div><span class="label">Languages:</span> Python, SQL, TypeScript, Java, C++</div>
+    <div><span class="label">Web:</span> React, Next.js, Flask, REST APIs, Tailwind CSS</div>
+    <div><span class="label">Databases:</span> PostgreSQL, Neon, Azure SQL</div>
+    <div><span class="label">Tools:</span> GitHub, Jupyter, VS Code, Postman, Vercel, Excel</div>
+  </div>
+</body>
+</html>
