@@ -7,7 +7,7 @@ export default function Projects() {
       <div className={layout.containerWide}>
         <div className="mb-8 flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end">
           <div>
-            <p className={typography.label}>Engineering</p>
+            <p className={typography.label}>Selected Work</p>
 
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
               Projects.
@@ -43,6 +43,10 @@ export default function Projects() {
                 {project.description}
               </p>
 
+              <p className="mt-4 font-mono text-xs font-bold uppercase tracking-[0.15em] text-foreground">
+                {project.result}
+              </p>
+
               <div className="mt-5 flex flex-wrap gap-2">
                 {project.tech.map((item) => (
                   <span key={item} className={tag.base}>
@@ -53,17 +57,10 @@ export default function Projects() {
 
               <div className="mt-6 flex flex-wrap gap-5 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-muted-light">
                 <span>{project.language}</span>
-                <span>★ {project.stars ?? 0}</span>
-                <span>⑂ {project.forks ?? 0}</span>
-                {project.version && <span>{project.version}</span>}
               </div>
             </article>
           ))}
         </div>
-
-        <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.25em] text-muted-light">
-          Live from GitHub style layout
-        </p>
       </div>
     </section>
   );

@@ -1,43 +1,38 @@
 export type Project = {
   title: string;
   description: string;
+  result: string;
   tech: string[];
   language: string;
   github: string;
-  stars?: number;
-  forks?: number;
-  version?: string;
 };
 
 export const projects: Project[] = [
   {
     title: "Brain Tumor MRI Classification",
     description:
-      "PyTorch ResNet18 model that classifies brain MRI images into glioma, meningioma, no tumor, and pituitary tumor categories.",
-    tech: ["python", "pytorch", "resnet18", "machine-learning"],
+      "Trained a ResNet18 convolutional neural network in PyTorch to classify brain MRI scans as glioma, meningioma, pituitary tumor, or no tumor.",
+    result: "95% accuracy · Improved model in progress (capstone)",
+    tech: ["pytorch", "resnet18", "deep-learning", "computer-vision"],
     language: "Python",
     github: "https://github.com/hanle25/Brain-Tumor-MRI-Classification",
-    stars: 0,
-    forks: 0,
   },
   {
-    title: "Truck Assignment Web Application",
+    title: "Truck Assignment Web App",
     description:
-      "Internal delivery planning system that assigns trucks to customers using distance, capacity, storage, and route constraints.",
+      "Delivery planning tool built during my internship at Phat Thinh Vina. Assigns trucks to customers using distance, capacity, storage, and route constraints, with a React frontend, Flask API, and PostgreSQL database.",
+    result: "Cut truck assignment time by 70%",
     tech: ["react", "flask", "postgresql", "sqlalchemy", "rest-api"],
     language: "TypeScript / Python",
     github: "https://github.com/hanle25/PhatThinhVina",
-    stars: 0,
-    forks: 0,
   },
   {
-    title: "Aircraft Operations Management System",
+    title: "Airport Ground Handling Simulation",
     description:
-      "Python simulation system for aircraft turnaround operations, gate assignment, disruption handling, and operations analytics.",
-    tech: ["python", "pandas", "simulation", "analytics"],
+      "Randomized Python simulation of aircraft turnarounds: parallel ground-handling tasks, a 10% per-task disruption model, and priority-queue gate assignment across 10 gates, with turnaround analysis in pandas and Matplotlib. Based on published ground-handling research.",
+    result: "10 gates · 6 parallel tasks · 10% disruption model",
+    tech: ["numpy", "pandas", "matplotlib", "simulation"],
     language: "Python",
     github: "https://github.com/hanle25/Aircraft-Operations-Management-System",
-    stars: 0,
-    forks: 0,
   },
 ];
