@@ -34,7 +34,7 @@ export default function Image() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 112, letterSpacing: -4 }}>
+          <div style={{ fontSize: 112, letterSpacing: -4, color: "#fde68a" }}>
             Han Le
           </div>
           <div style={{ fontSize: 52, marginTop: 8 }}>
