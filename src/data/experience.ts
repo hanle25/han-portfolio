@@ -10,6 +10,19 @@ export type Experience = {
 
 export const experience: Experience[] = [
     {
+        role: "B.S. Computer Information Systems",
+        company: "Cal Poly Pomona",
+        location: "Pomona, CA",
+        date: "Aug 2024 – May 2027 (Expected)",
+        type: "Education",
+        points: [
+        "Minor in Data Science.",
+        "GPA: 3.8",
+        "Capstone: building an improved brain tumor MRI classifier (in progress).",
+        ],
+        tech: [],
+    },
+    {
         role: "Instructor Student Assistant",
         company: "Cal Poly Pomona — CIS Department",
         location: "Pomona, CA",
@@ -44,10 +57,21 @@ export const experience: Experience[] = [
         date: "Nov 2024 – May 2025",
         type: "Campus Role",
         points: [
-        "Supported technical projects, website updates, and student innovation activities.",
-        "Helped maintain web content and improve usability.",
-        "Supported students with technical setup and project development.",
+        "Developed a Repetier account creation system using React, JavaScript, HTML, and CSS for 3D printing lab users.",
+        "Redesigned and optimized the SIIL website to improve accessibility and user experience.",
+        "Troubleshot technical issues with IT staff, helping maintain reliable lab operations.",
         ],
-        tech: ["Web Support", "CMS", "Accessibility", "Technical Support"],
+        tech: ["React", "JavaScript", "HTML/CSS", "Accessibility"],
+    },
+    {
+        role: "A.S. Computer Science & A.S. Mathematics",
+        company: "Orange Coast College",
+        location: "Costa Mesa, CA",
+        date: "Jan 2022 – May 2024",
+        type: "Education",
+        points: [
+        "Earned a C++ Programming certificate.",
+        ],
+        tech: ["C++ Programming", "Calculus I", "Calculus II", "Calculus III", "Linear Algebra", "Differential Equations"],
     },
 ];

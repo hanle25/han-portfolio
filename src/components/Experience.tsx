@@ -17,7 +17,7 @@ export default function Experience() {
     <section id="experience" className={layout.section}>
       <div className={`${layout.containerWide} grid gap-16 lg:grid-cols-[360px_1fr]`}>
         <aside className="lg:sticky lg:top-28 lg:h-fit">
-          <p className={typography.label}>Professional Timeline</p>
+          <p className={typography.label}>Work &amp; Education</p>
 
           <h2 className={typography.heading}>
             Turning data and real problems into working tools.
@@ -61,6 +61,10 @@ export default function Experience() {
 
                 <div className="flex flex-col justify-between gap-4 md:flex-row md:items-start">
                   <div>
+                    {item.type === "Education" && (
+                      <p className={`mb-2 ${typography.label}`}>Education</p>
+                    )}
+
                     <h3 className="text-2xl font-extrabold uppercase tracking-tight text-foreground">
                       {item.role}
                     </h3>
@@ -87,13 +91,15 @@ export default function Experience() {
                   ))}
                 </ul>
 
-                <div className="mt-7 flex flex-wrap gap-2 border-t border-border pt-5">
-                  {item.tech.map((tech) => (
-                    <span key={tech} className={tag.base}>
-                      {tech}
-                    </span>
-                  ))}
-                </div>
+                {item.tech.length > 0 && (
+                  <div className="mt-7 flex flex-wrap gap-2 border-t border-border pt-5">
+                    {item.tech.map((tech) => (
+                      <span key={tech} className={tag.base}>
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </article>
             ))}
           </div>
