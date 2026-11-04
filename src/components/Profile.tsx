@@ -52,17 +52,12 @@ export default function Profile() {
           </div>
 
           <div className="mt-6 border-t border-border pt-6">
-            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.3em] text-muted-light">
-              Full-Stack Developer
-            </p>
-
             <h2 className="mt-3 text-2xl font-extrabold text-foreground">
-              Data Science Student
+              Data Scientist &amp; Developer
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-muted">
-              Building software with React, Next.js, TypeScript, Python, Flask,
-              SQL, and PostgreSQL.
+              I turn data into apps and tools people actually use.
             </p>
           </div>
         </aside>

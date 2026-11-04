@@ -11,22 +11,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Truck Assignment Web Application",
-    description:
-      "Internal delivery planning system that assigns trucks to customers using distance, capacity, storage, and route constraints.",
-    tech: ["react", "flask", "postgresql", "sqlalchemy", "rest-api"],
-    language: "TypeScript / Python",
-    github: "https://github.com/hanle25/PhatThinhVina",
-    stars: 0,
-    forks: 0,
-  },
-  {
     title: "Brain Tumor MRI Classification",
     description:
       "PyTorch ResNet18 model that classifies brain MRI images into glioma, meningioma, no tumor, and pituitary tumor categories.",
     tech: ["python", "pytorch", "resnet18", "machine-learning"],
     language: "Python",
     github: "https://github.com/hanle25/Brain-Tumor-MRI-Classification",
+    stars: 0,
+    forks: 0,
+  },
+  {
+    title: "Truck Assignment Web Application",
+    description:
+      "Internal delivery planning system that assigns trucks to customers using distance, capacity, storage, and route constraints.",
+    tech: ["react", "flask", "postgresql", "sqlalchemy", "rest-api"],
+    language: "TypeScript / Python",
+    github: "https://github.com/hanle25/PhatThinhVina",
     stars: 0,
     forks: 0,
   },
