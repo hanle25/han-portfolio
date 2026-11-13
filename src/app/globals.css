@@ -169,16 +169,21 @@ a {
   top: 8px;
   left: 85%;
   width: 110px;
-  height: 1px;
+  height: 2px;
+  border-radius: 9999px;
   pointer-events: none;
   opacity: 0;
-  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.35));
+  /* drop-shadow (not box-shadow) so the glow follows the gradient and
+     is brightest at the head. */
+  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.6));
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.35));
   transform-origin: left center;
   animation: shooting-star 7s ease-out 1s infinite;
 }
 
 .dark .shooting-star {
-  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.9));
+  background: linear-gradient(to right, transparent, #ffffff);
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
 }
 
 .shooting-star-2 {
