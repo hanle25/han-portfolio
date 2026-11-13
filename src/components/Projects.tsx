@@ -38,14 +38,20 @@ export default function Projects() {
               key={project.title}
               className="border border-border bg-card p-6 transition hover:bg-surface"
             >
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xl font-extrabold tracking-tight text-foreground hover:underline"
-              >
-                {project.title}
-              </a>
+              {project.github ? (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xl font-extrabold tracking-tight text-foreground hover:underline"
+                >
+                  {project.title}
+                </a>
+              ) : (
+                <h3 className="text-xl font-extrabold tracking-tight text-foreground">
+                  {project.title}
+                </h3>
+              )}
 
               <p className={`mt-3 ${typography.body}`}>
                 {project.description}

@@ -24,9 +24,10 @@ export default function Experience() {
           </h2>
 
           <p className={`mt-8 ${typography.body}`}>
-            I&apos;ve built a delivery planning tool used by employees, designed
-            its database, and helped students learn Python and databases. Now
-            I&apos;m focused on machine learning.
+            I&apos;ve built a logistics optimization platform used by dispatch
+            staff, designed its database, and helped 218 students learn SQL,
+            database design, and Python. Now I&apos;m focused on machine
+            learning.
           </p>
 
           <div className="mt-10 space-y-4">
