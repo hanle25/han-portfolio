@@ -137,6 +137,26 @@ a {
   }
 }
 
+/* Frosted "liquid glass" hero cards: tinted card color at 55% with a
+   backdrop blur, so stars behind show as soft glows while text stays
+   readable, plus a thin bright edge and a faint top highlight. */
+.glass-card {
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+  -webkit-backdrop-filter: blur(3px) saturate(140%);
+  backdrop-filter: blur(3px) saturate(140%);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.dark .glass-card {
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
 /* Shooting stars: a short streak that crosses once per 7s cycle (~0.8s)
    and stays hidden the rest of the time. The two are offset by 3.5s, so
    one crosses about every 3.5 seconds. Rotated 168deg so it falls gently

@@ -12,7 +12,7 @@ export default function Profile() {
       <div
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >
-        <div className="border border-border bg-card p-8 md:p-10">
+        <div className="glass-card p-8 md:p-10">
           <Typewriter
             startOn="load"
             lines={[
@@ -78,7 +78,7 @@ export default function Profile() {
           </div>
         </div>
 
-        <aside className="border border-border bg-card p-5">
+        <aside className="glass-card p-5">
           <div
             className="grid h-90 place-items-center overflow-hidden border border-border bg-surface"
             aria-label="Han Le profile placeholder"
