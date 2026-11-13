@@ -139,6 +139,47 @@ a {
   }
 }
 
+/* Scroll reveal. Only hides content once MotionObserver has added
+   .js-motion (skipped for reduced motion), so the server HTML is always
+   readable. Uses an animation, not a transition, so it doesn't override
+   the hover transitions on cards. */
+.js-motion [data-reveal]:not(.is-visible) {
+  opacity: 0;
+}
+
+.js-motion [data-reveal].is-visible {
+  animation: reveal-up 0.45s ease-out var(--reveal-delay, 0ms) backwards;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+/* Timeline: the accent line grows with --timeline-progress (set on
+   scroll), and each node turns accent once its entry reaches mid-screen. */
+.timeline-progress {
+  transform: scaleY(var(--timeline-progress, 0));
+  transform-origin: top;
+}
+
+.timeline-node,
+.timeline-node > div {
+  transition:
+    border-color 0.3s ease-out,
+    background-color 0.3s ease-out;
+}
+
+[data-node].is-active .timeline-node {
+  border-color: var(--accent);
+}
+
+[data-node].is-active .timeline-node > div {
+  background-color: var(--accent);
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

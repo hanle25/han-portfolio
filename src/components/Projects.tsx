@@ -13,7 +13,10 @@ export default function Projects() {
   return (
     <section id="projects" className={layout.section}>
       <div className={layout.containerWide}>
-        <div className="mb-8 flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end">
+        <div
+          data-reveal
+          className="mb-8 flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end"
+        >
           <div>
             <p className={typography.label}>Selected Work</p>
 
@@ -33,9 +36,11 @@ export default function Projects() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-2">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <article
               key={project.title}
+              data-reveal
+              style={{ "--reveal-delay": `${index * 80}ms` } as React.CSSProperties}
               className="border border-border bg-card p-6 transition hover:bg-surface"
             >
               {project.github ? (

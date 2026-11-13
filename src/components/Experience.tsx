@@ -16,7 +16,7 @@ export default function Experience() {
   return (
     <section id="experience" className={layout.section}>
       <div className={`${layout.containerWide} grid gap-16 lg:grid-cols-[360px_1fr]`}>
-        <aside className="lg:sticky lg:top-28 lg:h-fit">
+        <aside data-reveal className="lg:sticky lg:top-28 lg:h-fit">
           <p className={typography.label}>Work &amp; Education</p>
 
           <h2 className={typography.heading}>
@@ -52,11 +52,20 @@ export default function Experience() {
           </div>
         </aside>
 
-        <div className="relative border-l border-border pl-10">
+        <div data-timeline className="relative border-l border-border pl-10">
+          <div
+            aria-hidden={true}
+            className="timeline-progress absolute -left-px top-0 h-full w-px bg-accent"
+          />
           <div className="space-y-20">
             {experience.map((item) => (
-              <article key={`${item.role}-${item.company}`} className="relative">
-                <div className="absolute -left-11.75 top-1 flex h-4 w-4 items-center justify-center border border-border bg-background">
+              <article
+                key={`${item.role}-${item.company}`}
+                data-reveal
+                data-node
+                className="relative"
+              >
+                <div className="timeline-node absolute -left-11.75 top-1 flex h-4 w-4 items-center justify-center border border-border bg-background">
                   <div className="h-1.5 w-1.5 bg-foreground" />
                 </div>
 

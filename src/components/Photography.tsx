@@ -12,7 +12,10 @@ export default function Photography() {
   return (
     <section id="photography" className={layout.sectionAlt}>
       <div className={layout.containerWide}>
-        <div className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div
+          data-reveal
+          className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end"
+        >
           <div>
             <p className="font-mono text-xs font-bold uppercase tracking-[0.35em] text-muted-light">
               Camera snapshots
@@ -38,7 +41,13 @@ export default function Photography() {
                 <article
                   key={photo.id}
                   className="group border border-border bg-card p-4 transition duration-500 hover:-translate-y-1 hover:bg-surface"
-                  style={{ order: photos.indexOf(photo) }}
+                  data-reveal
+                  style={
+                    {
+                      order: photos.indexOf(photo),
+                      "--reveal-delay": `${c * 80}ms`,
+                    } as React.CSSProperties
+                  }
                 >
                   <div
                     className={`relative overflow-hidden bg-surface ${

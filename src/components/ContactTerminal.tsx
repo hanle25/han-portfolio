@@ -5,7 +5,7 @@ export default function ContactTerminal() {
     <section id="contact" className={layout.section}>
       <div className={layout.containerWide}>
         <div className="grid gap-8 lg:grid-cols-[360px_1fr]">
-          <div>
+          <div data-reveal>
             <p className={typography.label}>CONTACT</p>
 
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
@@ -33,7 +33,11 @@ export default function ContactTerminal() {
             </div>
           </div>
 
-          <div className="border border-border bg-card">
+          <div
+            data-reveal
+            style={{ "--reveal-delay": "80ms" } as React.CSSProperties}
+            className="border border-border bg-card"
+          >
             <div className="border-b border-border px-5 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-muted-light">
               ~ shell
             </div>
