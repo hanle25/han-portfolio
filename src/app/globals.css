@@ -73,7 +73,7 @@ a {
 
 .dark .bg-stars {
   --star-max: 1;
-  background: linear-gradient(to bottom, #000000 0%, #0b1226 100%);
+  background: #000000;
 }
 
 .bg-stars::before,
