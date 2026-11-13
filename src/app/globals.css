@@ -158,11 +158,11 @@ a {
 }
 
 /* Shooting stars: a short streak that crosses once per 7s cycle (~0.8s)
-   and stays hidden the rest of the time. The two are offset by 3.5s, so
-   one crosses about every 3.5 seconds. Rotated 168deg so it falls gently
+   and stays hidden the rest of the time. The four are offset by 1.75s, so
+   one crosses about every 2 seconds. Rotated 168deg so it falls gently
    down-left, moving along its own length with the bright head in front.
-   Each one stays inside the hero's 96px top or bottom padding, so it
-   crosses open sky instead of hiding behind the cards. */
+   1 and 2 cross the open sky in the hero's top and bottom padding; 3 and
+   4 cross behind the glass cards. */
 .shooting-star {
   position: absolute;
   z-index: -1;
@@ -185,6 +185,47 @@ a {
   top: calc(100% - 88px);
   left: 60%;
   animation-delay: 4.5s;
+}
+
+.shooting-star-3 {
+  top: 38%;
+  left: 75%;
+  animation-delay: 2.75s;
+}
+
+.shooting-star-4 {
+  top: 62%;
+  left: 45%;
+  animation-delay: 6.25s;
+}
+
+/* Sparkle stars: small ✦ that blink bright then dim, each on its own
+   duration and delay (set inline) so they never blink together. */
+.sparkle {
+  position: absolute;
+  z-index: -1;
+  line-height: 1;
+  pointer-events: none;
+  color: rgba(0, 0, 0, 0.35);
+  opacity: 0.2;
+  animation: sparkle-blink 3s ease-in-out infinite;
+}
+
+.dark .sparkle {
+  color: #ffffff;
+}
+
+@keyframes sparkle-blink {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+    text-shadow: 0 0 8px currentColor;
+  }
 }
 
 @keyframes shooting-star {
@@ -214,6 +255,11 @@ a {
 
   .shooting-star {
     display: none;
+  }
+
+  .sparkle {
+    animation: none;
+    opacity: 0.6;
   }
 }
 

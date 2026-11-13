@@ -3,11 +3,44 @@ import StarParallax from "@/components/StarParallax";
 import Typewriter from "@/components/Typewriter";
 import { button, layout, typography } from "@/styles/theme";
 
+// Blinking ✦ sparkles in the hero sky: position, size, and their own
+// blink timing so they stay out of sync. All sit in open sky (the hero's
+// 96px top/bottom padding or 24px side gutters), never behind the glass
+// cards, because a bright sparkle behind text drops its contrast below 4.5:1.
+const sparkles = [
+  { top: "20px", left: "12%", size: 11, duration: "2.2s", delay: "-0.4s" },
+  { top: "48px", left: "55%", size: 9, duration: "3.1s", delay: "-1.7s" },
+  { top: "30%", left: "calc(100% - 17px)", size: 10, duration: "4.6s", delay: "-2.9s" },
+  { top: "64px", left: "33%", size: 10, duration: "2.8s", delay: "-1.1s" },
+  { top: "calc(100% - 60px)", left: "88%", size: 13, duration: "3.7s", delay: "-0.2s" },
+  { top: "calc(100% - 30px)", left: "20%", size: 10, duration: "5s", delay: "-3.6s" },
+  { top: "calc(100% - 45px)", left: "70%", size: 12, duration: "2.5s", delay: "-1.4s" },
+  { top: "58%", left: "7px", size: 9, duration: "4.1s", delay: "-2.3s" },
+];
+
 export default function Profile() {
   return (
     <section id="profile" className={`${layout.section} bg-stars`}>
       <span aria-hidden={true} className="shooting-star" />
       <span aria-hidden={true} className="shooting-star shooting-star-2" />
+      <span aria-hidden={true} className="shooting-star shooting-star-3" />
+      <span aria-hidden={true} className="shooting-star shooting-star-4" />
+      {sparkles.map((s, index) => (
+        <span
+          key={index}
+          aria-hidden={true}
+          className="sparkle"
+          style={{
+            top: s.top,
+            left: s.left,
+            fontSize: s.size,
+            animationDuration: s.duration,
+            animationDelay: s.delay,
+          }}
+        >
+          ✦
+        </span>
+      ))}
       <StarParallax />
       <div
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
