@@ -2,7 +2,7 @@ import { button, layout, typography } from "@/styles/theme";
 
 export default function Profile() {
   return (
-    <section id="profile" className={`${layout.section} bg-crosshair`}>
+    <section id="profile" className={`${layout.section} bg-stars`}>
       <div
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >
