@@ -378,6 +378,20 @@ a {
   }
 }
 
+/* Menu active-section bar: slides and resizes between links. */
+.nav-bar {
+  transition:
+    transform 0.35s ease-out,
+    width 0.35s ease-out,
+    opacity 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-bar {
+    transition: none;
+  }
+}
+
 /* Typewriter cursor */
 .type-cursor {
   animation: cursor-blink 1s steps(1) infinite;

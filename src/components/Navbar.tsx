@@ -1,5 +1,6 @@
 import Link from "next/link";
 import MobileMenu from "./MobileMenu";
+import NavLinks from "./NavLinks";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
@@ -24,17 +25,7 @@ export default function Navbar() {
           </Link>
         </div>
 
-        <div className="hidden items-center gap-8 font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-muted-light md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="transition hover:text-foreground"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </div>
+        <NavLinks links={navLinks} />
 
         <div className="flex items-center gap-3">
           <ThemeToggle />
