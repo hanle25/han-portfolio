@@ -378,6 +378,18 @@ a {
   }
 }
 
+/* Photos "develop" like a darkroom print the first time they scroll in
+   (only with motion on, since .is-visible is only added then). */
+.is-visible .photo-develop {
+  animation: photo-develop 1.4s ease-out 0.2s backwards;
+}
+
+@keyframes photo-develop {
+  from {
+    filter: grayscale(1) blur(6px) brightness(0.8);
+  }
+}
+
 /* Menu active-section bar: slides and resizes between links. */
 .nav-bar {
   transition:

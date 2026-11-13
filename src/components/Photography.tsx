@@ -59,7 +59,7 @@ export default function Photography() {
                       alt={photo.alt}
                       fill
                       sizes="(min-width: 1024px) 33vw, 100vw"
-                      className="object-cover transition duration-700 group-hover:scale-105"
+                      className="photo-develop object-cover transition duration-700 group-hover:scale-105"
                       style={{ objectPosition: photo.position ?? "center" }}
                     />
                   </div>
