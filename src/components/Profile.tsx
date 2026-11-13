@@ -1,4 +1,5 @@
 import { Metric } from "@/components/RichText";
+import StarParallax from "@/components/StarParallax";
 import Typewriter from "@/components/Typewriter";
 import { button, layout, typography } from "@/styles/theme";
 
@@ -7,6 +8,7 @@ export default function Profile() {
     <section id="profile" className={`${layout.section} bg-stars`}>
       <span aria-hidden={true} className="shooting-star" />
       <span aria-hidden={true} className="shooting-star shooting-star-2" />
+      <StarParallax />
       <div
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >
