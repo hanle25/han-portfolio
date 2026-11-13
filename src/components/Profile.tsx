@@ -4,6 +4,8 @@ import { button, layout, typography } from "@/styles/theme";
 export default function Profile() {
   return (
     <section id="profile" className={`${layout.section} bg-stars`}>
+      <span aria-hidden={true} className="shooting-star" />
+      <span aria-hidden={true} className="shooting-star shooting-star-2" />
       <div
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >

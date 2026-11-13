@@ -131,11 +131,63 @@ a {
   }
 }
 
+/* Shooting stars: a short streak that crosses once per cycle and stays
+   hidden the rest of the time. Rotated 168deg so it falls gently
+   down-left, moving along its own length with the bright head in front.
+   Each one stays inside the hero's 96px top or bottom padding, so it
+   crosses open sky instead of hiding behind the cards. */
+.shooting-star {
+  position: absolute;
+  z-index: -1;
+  top: 8px;
+  left: 85%;
+  width: 110px;
+  height: 1px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.35));
+  transform-origin: left center;
+  animation: shooting-star 11s ease-out 2s infinite;
+}
+
+.dark .shooting-star {
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.9));
+}
+
+.shooting-star-2 {
+  top: calc(100% - 88px);
+  left: 60%;
+  animation-duration: 13s;
+  animation-delay: 7s;
+}
+
+@keyframes shooting-star {
+  0% {
+    opacity: 0;
+    transform: rotate(168deg) translateX(0);
+  }
+  1% {
+    opacity: 1;
+  }
+  7% {
+    opacity: 0;
+    transform: rotate(168deg) translateX(260px);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(168deg) translateX(260px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bg-stars::before,
   .bg-stars::after {
     animation: none;
     opacity: var(--star-max);
+  }
+
+  .shooting-star {
+    display: none;
   }
 }
 
