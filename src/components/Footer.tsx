@@ -9,7 +9,7 @@ export default function Footer({ className = "" }: { className?: string }) {
         className={`${layout.containerWide} flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left`}
       >
         <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-muted-light">
-          HANLE.© 2026 Han Le. All rights reserved.
+          © 2026 Han Le. All rights reserved.
         </p>
 
         <div className="flex gap-6 font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-muted-light">

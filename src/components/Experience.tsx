@@ -5,7 +5,7 @@ import { card, layout, tag, typography } from "@/styles/theme";
 const focusCards = [
   {
     title: "ML & Data Focus",
-    text: "Machine learning with PyTorch and scikit-learn, data analysis with pandas and NumPy, and clear visualizations with Matplotlib.",
+    text: "Machine learning with PyTorch and scikit-learn, data analysis with Pandas, and clear visualizations with Matplotlib and Power BI.",
   },
   {
     title: "What I Build",

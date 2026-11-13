@@ -33,7 +33,7 @@ export const experience: Experience[] = [
         "Prepared course materials and resolved technical issues for instructors, keeping labs and assignments on schedule.",
         "Taught debugging strategies so students could resolve database and code errors on their own.",
         ],
-        tech: ["Python", "SQL", "Excel", "Canvas", "Student Support"],
+        tech: ["Python", "SQL", "Database Design", "Debugging"],
     },
     {
         role: "Software Engineer Intern (Full-Stack & Data)",
