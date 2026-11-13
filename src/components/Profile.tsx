@@ -1,3 +1,4 @@
+import { Metric } from "@/components/RichText";
 import Typewriter from "@/components/Typewriter";
 import { button, layout, typography } from "@/styles/theme";
 
@@ -27,14 +28,16 @@ export default function Profile() {
 
           <p className={`mt-8 max-w-3xl ${typography.bodyLarge}`}>
             I&apos;m a Computer Information Systems student at Cal Poly Pomona
-            (Data Science minor, 3.8 GPA, graduating May 2027) who builds
-            data-driven applications end to end, from PostgreSQL schemas and
+            (Data Science minor, <Metric value="3.8" /> GPA, graduating May
+            2027) who builds data-driven applications end to end, from
+            PostgreSQL schemas and
             Python back ends to React interfaces and PyTorch models.
           </p>
 
           <p className={`mt-5 max-w-3xl ${typography.bodyLarge}`}>
             I shipped a logistics optimization platform that cut truck
-            assignment time by 70% and a deep-learning MRI classifier with 95%
+            assignment time by <Metric value="70%" /> and a deep-learning MRI
+            classifier with <Metric value="95%" />{" "}
             test accuracy. Now I&apos;m extending that classifier into my
             capstone: brain tumor detection and risk flagging.
           </p>

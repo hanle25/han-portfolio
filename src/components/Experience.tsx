@@ -1,3 +1,4 @@
+import RichText, { Metric } from "@/components/RichText";
 import { experience } from "@/data/experience";
 import { card, layout, tag, typography } from "@/styles/theme";
 
@@ -25,7 +26,8 @@ export default function Experience() {
 
           <p className={`mt-8 ${typography.body}`}>
             I&apos;ve built a logistics optimization platform used by dispatch
-            staff, designed its database, and helped 218 students learn SQL,
+            staff, designed its database, and helped <Metric value="218" />{" "}
+            students learn SQL,
             database design, and Python. Now I&apos;m focused on machine
             learning.
           </p>
@@ -96,7 +98,7 @@ export default function Experience() {
                 >
                   {item.points.map((point) => (
                     <li key={point} className="pl-1">
-                      {point}
+                      <RichText text={point} />
                     </li>
                   ))}
                 </ul>

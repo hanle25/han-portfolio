@@ -17,7 +17,7 @@ export const experience: Experience[] = [
         type: "Education",
         points: [
         "Minor in Data Science.",
-        "GPA: 3.8",
+        "GPA: [[3.8]]",
         "Capstone: Brain Tumor Detection & Risk Flagging (in progress).",
         ],
         tech: [],
@@ -29,7 +29,7 @@ export const experience: Experience[] = [
         date: "Sep 2025 – May 2026",
         type: "Student Assistant",
         points: [
-        "Supported 218 students in Management Information Systems over the academic year with SQL, database design, and Python through office hours and one-on-one debugging.",
+        "Supported [[218]] students in Management Information Systems over the academic year with SQL, database design, and Python through office hours and one-on-one debugging.",
         "Prepared course materials and resolved technical issues for instructors, keeping labs and assignments on schedule.",
         "Taught debugging strategies so students could resolve database and code errors on their own.",
         ],
@@ -42,7 +42,7 @@ export const experience: Experience[] = [
         date: "Apr 2025 – Sep 2025",
         type: "Internship",
         points: [
-        "Replaced a manual truck assignment process with a web-based logistics optimization platform (React, Flask, Neon/PostgreSQL) that schedules ~10 B2B orders a day (800 kg – 4 tons each) across a 2–3 truck fleet, reducing assignment time by 70%.",
+        "Replaced a manual truck assignment process with a web-based logistics optimization platform (React, Flask, Neon/PostgreSQL) that schedules [[~10]] B2B orders a day ([[800]] kg – [[4]] tons each) across a [[2–3]] truck fleet, reducing assignment time by [[70%]].",
         "Designed a relational PostgreSQL schema for customers, vehicles, storage sites, and delivery orders, giving dispatch staff a single consistent source of delivery data.",
         "Implemented bin-packing and distance-based route grouping algorithms that check truck capacity, product weight, and volume to match each order to a suitable truck, improving truck utilization and lowering delivery costs.",
         "Developed customer grouping and off-route detection features that helped staff plan deliveries faster and avoid costly detours.",
@@ -56,7 +56,7 @@ export const experience: Experience[] = [
         date: "Nov 2024 – May 2025",
         type: "Campus Role",
         points: [
-        "Built a Repetier account creation system (React, JavaScript, HTML/CSS) serving 600–800 3D printing lab user accounts.",
+        "Built a Repetier account creation system (React, JavaScript, HTML/CSS) serving [[600–800]] 3D printing lab user accounts.",
         "Redesigned the SIIL's public, campus-wide website to improve accessibility and user experience.",
         "Troubleshot lab hardware and software issues with IT staff to keep lab operations reliable.",
         ],

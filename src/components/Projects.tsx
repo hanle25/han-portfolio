@@ -1,4 +1,5 @@
 import CountUp from "@/components/CountUp";
+import RichText from "@/components/RichText";
 import { projects } from "@/data/projects";
 import { layout, tag, typography } from "@/styles/theme";
 
@@ -66,7 +67,7 @@ export default function Projects() {
               )}
 
               <p className={`mt-3 ${typography.body}`}>
-                {project.description}
+                <RichText text={project.description} />
               </p>
 
               <p className="mt-4 font-mono text-xs font-bold uppercase tracking-[0.15em] text-foreground">

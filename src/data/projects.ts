@@ -19,7 +19,7 @@ export const projects: Project[] = [
   {
     title: "Brain Tumor MRI Classification",
     description:
-      "Trained and evaluated a ResNet18 convolutional neural network in PyTorch on 3,200 MRI scans to classify them as glioma, meningioma, pituitary tumor, or no tumor. Analyzed the confusion matrix and per-class metrics to pinpoint misclassification patterns between tumor types.",
+      "Trained and evaluated a ResNet18 convolutional neural network in PyTorch on [[3,200]] MRI scans to classify them as glioma, meningioma, pituitary tumor, or no tumor. Analyzed the confusion matrix and per-class metrics to pinpoint misclassification patterns between tumor types.",
     result: "95% test accuracy · 3,200 MRI scans",
     tech: ["pytorch", "resnet18", "deep-learning", "computer-vision"],
     language: "Python",
@@ -37,7 +37,7 @@ export const projects: Project[] = [
   {
     title: "Airport Ground Handling Simulation",
     description:
-      "Python simulation of aircraft turnarounds that processes 15+ concurrent flight operations with automated gate assignment. Analyzed flight performance, turnaround delays, and operational results with pandas and visualized them in Matplotlib.",
+      "Python simulation of aircraft turnarounds that processes [[15+]] concurrent flight operations with automated gate assignment. Analyzed flight performance, turnaround delays, and operational results with pandas and visualized them in Matplotlib.",
     result: "15+ concurrent flights · Automated gate assignment",
     tech: ["numpy", "pandas", "matplotlib", "simulation"],
     language: "Python",

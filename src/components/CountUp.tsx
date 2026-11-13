@@ -45,7 +45,7 @@ export default function CountUp({ text }: { text: string }) {
     };
   }, [text]);
 
-  const parts = text.split(/(\d[\d,]*)/);
+  const parts = text.split(/(\d[\d,]*(?:\.\d+)?)/);
 
   return (
     <span ref={ref}>
@@ -54,10 +54,13 @@ export default function CountUp({ text }: { text: string }) {
         {parts.map((part, index) => {
           if (index % 2 === 0) return part;
           const target = Number(part.replace(/,/g, ""));
-          const value = Math.round(target * progress);
-          const shown = part.includes(",")
-            ? value.toLocaleString("en-US")
-            : String(value);
+          const decimals = part.split(".")[1]?.length ?? 0;
+          const value = target * progress;
+          const shown = decimals
+            ? value.toFixed(decimals)
+            : part.includes(",")
+              ? Math.round(value).toLocaleString("en-US")
+              : String(Math.round(value));
           return (
             <span key={index} className="relative inline-block">
               <span className="invisible">{part}</span>
