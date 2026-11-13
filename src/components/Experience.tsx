@@ -68,7 +68,10 @@ export default function Experience() {
                 className="relative"
               >
                 <div className="timeline-node absolute -left-11.75 top-1 flex h-4 w-4 items-center justify-center border border-border bg-background">
-                  <div className="h-1.5 w-1.5 bg-foreground" />
+                  <div className="node-dot h-1.5 w-1.5 bg-foreground" />
+                  <span aria-hidden={true} className="node-star">
+                    ✦
+                  </span>
                 </div>
 
                 <div className="flex flex-col justify-between gap-4 md:flex-row md:items-start">

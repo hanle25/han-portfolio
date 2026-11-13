@@ -211,25 +211,66 @@ a {
 }
 
 /* Timeline: the accent line grows with --timeline-progress (set on
-   scroll), and each node turns accent once its entry reaches mid-screen. */
+   scroll), and each square node turns into a glowing accent star once its
+   entry reaches mid-screen. */
 .timeline-progress {
   transform: scaleY(var(--timeline-progress, 0));
   transform-origin: top;
 }
 
-.timeline-node,
-.timeline-node > div {
+.timeline-node {
+  transition: border-color 0.3s ease-out;
+}
+
+.node-dot {
+  transition: opacity 0.3s ease-out;
+}
+
+.node-star {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0;
+  transform: scale(0.3);
   transition:
-    border-color 0.3s ease-out,
-    background-color 0.3s ease-out;
+    opacity 0.4s ease-out,
+    transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 [data-node].is-active .timeline-node {
-  border-color: var(--accent);
+  border-color: transparent;
 }
 
-[data-node].is-active .timeline-node > div {
-  background-color: var(--accent);
+[data-node].is-active .node-dot {
+  opacity: 0;
+}
+
+[data-node].is-active .node-star {
+  opacity: 1;
+  transform: scale(1);
+  animation: star-glow 1.4s ease-out 0.15s;
+}
+
+@keyframes star-glow {
+  30% {
+    text-shadow:
+      0 0 6px var(--accent),
+      0 0 14px var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-node,
+  .node-dot,
+  .node-star,
+  [data-node].is-active .node-star {
+    transition: none;
+    animation: none;
+  }
 }
 
 /* Typewriter cursor */
