@@ -1,3 +1,4 @@
+import CountUp from "@/components/CountUp";
 import { projects } from "@/data/projects";
 import { layout, tag, typography } from "@/styles/theme";
 
@@ -41,7 +42,7 @@ export default function Projects() {
               key={project.title}
               data-reveal
               style={{ "--reveal-delay": `${index * 80}ms` } as React.CSSProperties}
-              className="border border-border bg-card p-6 transition hover:bg-surface"
+              className="group border border-border bg-card p-6 transition duration-300 hover:-translate-y-1 hover:border-accent hover:bg-surface"
             >
               {project.github ? (
                 <a
@@ -51,6 +52,12 @@ export default function Projects() {
                   className="text-xl font-extrabold tracking-tight text-foreground hover:underline"
                 >
                   {project.title}
+                  <span
+                    aria-hidden={true}
+                    className="ml-2 inline-block -translate-x-1 text-accent opacity-0 transition duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                  >
+                    ↗
+                  </span>
                 </a>
               ) : (
                 <h3 className="text-xl font-extrabold tracking-tight text-foreground">
@@ -63,7 +70,7 @@ export default function Projects() {
               </p>
 
               <p className="mt-4 font-mono text-xs font-bold uppercase tracking-[0.15em] text-foreground">
-                {project.result}
+                <CountUp text={project.result} />
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
