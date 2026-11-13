@@ -61,6 +61,15 @@ export default function Profile() {
               GitHub
             </a>
 
+            <a
+              href="https://www.linkedin.com/in/hanl25"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={button.secondary}
+            >
+              LinkedIn
+            </a>
+
             <a href="/contact" className={button.secondary}>
               Contact Me
             </a>
