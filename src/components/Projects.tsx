@@ -74,8 +74,12 @@ export default function Projects() {
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
-                {project.tech.map((item) => (
-                  <span key={item} className={tag.base}>
+                {project.tech.map((item, tagIndex) => (
+                  <span
+                    key={item}
+                    className={`${tag.base} transition-colors duration-300 group-hover:border-accent group-hover:text-foreground`}
+                    style={{ transitionDelay: `${tagIndex * 60}ms` }}
+                  >
                     {item}
                   </span>
                 ))}
