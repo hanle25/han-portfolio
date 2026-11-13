@@ -7,7 +7,7 @@ export default function ContactTerminal() {
       <div className={layout.containerWide}>
         <div className="grid gap-8 lg:grid-cols-[360px_1fr]">
           <div data-reveal>
-            <p className={typography.label}>CONTACT</p>
+            <p className={typography.label}><span aria-hidden={true} className="label-star">✦</span>CONTACT</p>
 
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
               Contact.

@@ -7,7 +7,7 @@ export default function Toolkit() {
       <div className={layout.containerWide}>
         <div className="grid gap-10 lg:grid-cols-[320px_1fr]">
           <div data-reveal>
-            <p className={typography.label}>Toolkit</p>
+            <p className={typography.label}><span aria-hidden={true} className="label-star">✦</span>Toolkit</p>
 
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
               Tech Stack.

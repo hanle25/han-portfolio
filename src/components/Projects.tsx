@@ -19,7 +19,7 @@ export default function Projects() {
           className="mb-8 flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end"
         >
           <div>
-            <p className={typography.label}>Selected Work</p>
+            <p className={typography.label}><span aria-hidden={true} className="label-star">✦</span>Selected Work</p>
 
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
               Projects.

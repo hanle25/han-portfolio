@@ -203,6 +203,34 @@ a {
   animation: reveal-up 0.45s ease-out var(--reveal-delay, 0ms) backwards;
 }
 
+/* Section label star: twinkles once when its section is revealed (only
+   happens with motion on, since .is-visible is only added then). */
+.label-star {
+  display: inline-block;
+  margin-right: 0.6em;
+  color: var(--accent);
+}
+
+.is-visible .label-star {
+  animation: label-twinkle 1.2s ease-out 0.35s;
+}
+
+@keyframes label-twinkle {
+  0% {
+    opacity: 0.2;
+    transform: scale(0.5) rotate(0deg);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.4) rotate(45deg);
+    text-shadow: 0 0 10px var(--accent);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(90deg);
+  }
+}
+
 @keyframes reveal-up {
   from {
     opacity: 0;

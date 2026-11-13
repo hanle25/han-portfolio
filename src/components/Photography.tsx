@@ -18,7 +18,7 @@ export default function Photography() {
         >
           <div>
             <p className="font-mono text-xs font-bold uppercase tracking-[0.35em] text-muted-light">
-              Camera snapshots
+              <span aria-hidden={true} className="label-star">✦</span>Camera snapshots
             </p>
 
             <h2 className="mt-4 text-4xl font-extrabold tracking-tight text-foreground md:text-5xl">

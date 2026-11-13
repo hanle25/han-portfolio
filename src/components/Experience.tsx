@@ -18,7 +18,7 @@ export default function Experience() {
     <section id="experience" className={layout.section}>
       <div className={`${layout.containerWide} grid gap-16 lg:grid-cols-[360px_1fr]`}>
         <aside data-reveal className="lg:sticky lg:top-28 lg:h-fit">
-          <p className={typography.label}>Work &amp; Education</p>
+          <p className={typography.label}><span aria-hidden={true} className="label-star">✦</span>Work &amp; Education</p>
 
           <h2 className={typography.heading}>
             Turning data and real problems into working tools.
