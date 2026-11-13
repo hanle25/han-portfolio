@@ -162,7 +162,13 @@ export default function ContactPage() {
                 Send Message
               </button>
 
-              <p role="status" className="text-center text-sm text-muted">
+              <p
+                role="status"
+                className="relative overflow-hidden py-1 text-center text-sm text-muted"
+              >
+                {status === "sent" && (
+                  <span aria-hidden={true} className="sent-star" />
+                )}
                 {status === "sent" &&
                   "Message received. I'll get back to you as soon as possible."}
                 {status === "error" &&

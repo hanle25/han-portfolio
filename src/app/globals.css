@@ -440,6 +440,41 @@ a {
   }
 }
 
+/* Contact form: one accent shooting star crosses the "sent" message. */
+.sent-star {
+  position: absolute;
+  top: 50%;
+  left: -30%;
+  width: 90px;
+  height: 2px;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(to right, transparent, var(--accent));
+  filter: drop-shadow(0 0 4px var(--accent));
+  animation: sent-star 1.1s ease-out 0.1s;
+}
+
+@keyframes sent-star {
+  0% {
+    left: -30%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    left: 110%;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sent-star {
+    display: none;
+  }
+}
+
 /* Menu active-section bar: slides and resizes between links. */
 .nav-bar {
   transition:
