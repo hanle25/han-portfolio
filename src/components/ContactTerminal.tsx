@@ -1,3 +1,4 @@
+import Typewriter from "@/components/Typewriter";
 import { button, layout, typography } from "@/styles/theme";
 
 export default function ContactTerminal() {
@@ -42,19 +43,33 @@ export default function ContactTerminal() {
               ~ shell
             </div>
 
-            <div className="p-6 font-mono text-sm leading-8">
-              <p className="text-muted-light">$ contact --email</p>
-              <p className="text-foreground">han.ldg25@gmail.com</p>
-
-              <p className="mt-6 text-muted-light">$ open --github</p>
-              <p className="text-foreground">github.com/hanle25</p>
-
-              <p className="mt-6 text-muted-light">$ status</p>
-              <p className="text-foreground">
-                Open to machine learning, data science, and software engineering
-                internships. Graduating May 2027.
-              </p>
-            </div>
+            <Typewriter
+              startOn="view"
+              className="p-6 font-mono text-sm leading-8"
+              lines={[
+                {
+                  text: "$ contact --email",
+                  className: "text-muted-light",
+                  typed: true,
+                },
+                { text: "han.ldg25@gmail.com", className: "text-foreground" },
+                {
+                  text: "$ open --github",
+                  className: "mt-6 text-muted-light",
+                  typed: true,
+                },
+                { text: "github.com/hanle25", className: "text-foreground" },
+                {
+                  text: "$ status",
+                  className: "mt-6 text-muted-light",
+                  typed: true,
+                },
+                {
+                  text: "Open to machine learning, data science, and software engineering internships. Graduating May 2027.",
+                  className: "text-foreground",
+                },
+              ]}
+            />
           </div>
         </div>
       </div>

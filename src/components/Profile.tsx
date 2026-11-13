@@ -1,3 +1,4 @@
+import Typewriter from "@/components/Typewriter";
 import { button, layout, typography } from "@/styles/theme";
 
 export default function Profile() {
@@ -7,9 +8,16 @@ export default function Profile() {
         className={`${layout.containerWide} grid gap-6 lg:grid-cols-[1fr_420px]`}
       >
         <div className="border border-border bg-card p-8 md:p-10">
-          <p className={typography.label}>
-            Seeking ML / Data Science Internships
-          </p>
+          <Typewriter
+            startOn="load"
+            lines={[
+              {
+                text: "Seeking ML / Data Science Internships",
+                className: typography.label,
+                typed: true,
+              },
+            ]}
+          />
 
           <h1 className="mt-6 max-w-4xl text-5xl font-extrabold leading-[0.95] tracking-tight text-foreground md:text-7xl">
             Hi, I&apos;m <span className="text-accent">Han Le.</span>
