@@ -131,8 +131,9 @@ a {
   }
 }
 
-/* Shooting stars: a short streak that crosses once per cycle and stays
-   hidden the rest of the time. Rotated 168deg so it falls gently
+/* Shooting stars: a short streak that crosses once per 7s cycle (~0.8s)
+   and stays hidden the rest of the time. The two are offset by 3.5s, so
+   one crosses about every 3.5 seconds. Rotated 168deg so it falls gently
    down-left, moving along its own length with the bright head in front.
    Each one stays inside the hero's 96px top or bottom padding, so it
    crosses open sky instead of hiding behind the cards. */
@@ -147,7 +148,7 @@ a {
   opacity: 0;
   background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.35));
   transform-origin: left center;
-  animation: shooting-star 11s ease-out 2s infinite;
+  animation: shooting-star 7s ease-out 1s infinite;
 }
 
 .dark .shooting-star {
@@ -157,8 +158,7 @@ a {
 .shooting-star-2 {
   top: calc(100% - 88px);
   left: 60%;
-  animation-duration: 13s;
-  animation-delay: 7s;
+  animation-delay: 4.5s;
 }
 
 @keyframes shooting-star {
@@ -166,10 +166,10 @@ a {
     opacity: 0;
     transform: rotate(168deg) translateX(0);
   }
-  1% {
+  1.5% {
     opacity: 1;
   }
-  7% {
+  12% {
     opacity: 0;
     transform: rotate(168deg) translateX(260px);
   }
