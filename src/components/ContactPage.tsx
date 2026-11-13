@@ -74,7 +74,7 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="/resume.pdf"
+                href="/Han_Le_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block text-muted hover:text-foreground"

@@ -44,7 +44,7 @@ export default function Profile() {
 
           <div className="mt-10 flex flex-wrap gap-4">
             <a
-              href="/resume.pdf"
+              href="/Han_Le_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className={button.primary}
