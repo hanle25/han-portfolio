@@ -3,8 +3,9 @@ import { layout } from "@/styles/theme";
 export default function Footer({ className = "" }: { className?: string }) {
   return (
     <footer
-      className={`border-t border-border bg-background px-6 py-8 ${className}`}
+      className={`relative border-t border-border bg-background px-6 py-8 ${className}`}
     >
+      <div aria-hidden={true} className="footer-stars" />
       <div
         className={`${layout.containerWide} flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left`}
       >
