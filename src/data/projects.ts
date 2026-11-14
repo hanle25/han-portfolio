@@ -11,8 +11,8 @@ export const projects: Project[] = [
   {
     title: "Brain Tumor MRI Classification",
     description:
-      "Fine-tuned a pretrained ResNet18 in PyTorch to classify brain MRIs as glioma, meningioma, pituitary tumor, or no tumor, and compared it against a CNN trained from scratch. Per-class recall showed glioma was the weakest class, with missed gliomas often labeled \"no tumor\", the costliest error in screening. I tested class-weighted fine-tuning and a two-model ensemble to fix it; neither beat the base model, so I kept ResNet18 and documented the trade-off.",
-    result: "[[95.2%]] test accuracy · [[1,600]] held-out scans · Beat CNN baseline",
+      "Fine-tuned a pretrained ResNet18 in PyTorch to classify brain MRIs as glioma, meningioma, pituitary tumor, or no tumor, and compared it against a CNN trained from scratch. Glioma was the hardest class to catch: missed gliomas were split between meningioma and \"no tumor\", and a missed tumor is the costliest error in screening. I tested class-weighted fine-tuning and a two-model ensemble to fix it; neither beat the base model's test accuracy, so I kept ResNet18 and documented the trade-off.",
+    result: "[[95.2%]] test accuracy · [[1,600]] held-out scans · Beat CNN on validation",
     tech: ["pytorch", "transfer-learning", "computer-vision", "model-evaluation"],
     language: "Python",
     github: "https://github.com/hanle25/Brain-Tumor-MRI-Classification",
