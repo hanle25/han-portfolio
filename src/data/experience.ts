@@ -35,7 +35,7 @@ export const experience: Experience[] = [
         tech: ["Python", "SQL", "Database Design", "Debugging"],
     },
     {
-        role: "Software Engineer Intern (Full-Stack & Data)",
+        role: "Software Engineer Intern\n(Full-Stack & Data)",
         company: "Phat Thinh Vina",
         location: "Ho Chi Minh City, Vietnam",
         date: "Apr 2025 – Sep 2025",

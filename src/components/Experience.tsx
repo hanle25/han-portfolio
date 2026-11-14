@@ -80,7 +80,7 @@ export default function Experience() {
                       {item.type === "Education" ? "Education" : "Work"}
                     </p>
 
-                    <h3 className="text-2xl font-extrabold uppercase tracking-tight text-foreground">
+                    <h3 className="whitespace-pre-line text-2xl font-extrabold uppercase tracking-tight text-foreground">
                       {item.role}
                     </h3>
 
