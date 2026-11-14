@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Han Le, Data Scientist & Developer, seeking ML / data science internships";
+  "Han Le, data science and machine learning, seeking data science / ML internships";
 export const size = {
   width: 1200,
   height: 630,
@@ -38,12 +38,12 @@ export default function Image() {
             Han Le
           </div>
           <div style={{ fontSize: 52, marginTop: 8 }}>
-            Data Scientist &amp; Developer
+            Data Science &amp; Machine Learning
           </div>
         </div>
 
         <div style={{ fontSize: 30, color: "#a3a3a3" }}>
-          Seeking ML / Data Science Internships · Cal Poly Pomona · May 2027
+          Seeking Data Science / ML Internships · Cal Poly Pomona · May 2027
         </div>
       </div>
     ),

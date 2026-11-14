@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 const title = "Han Le | Data Science & ML Portfolio";
 const description =
-  "Han Le, Computer Information Systems student at Cal Poly Pomona (Data Science minor, May 2027) seeking machine learning, data science, and developer internships.";
+  "Han Le, Computer Information Systems student at Cal Poly Pomona (Data Science minor, May 2027) seeking data science and machine learning internships.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hanle.dev"),

@@ -9,38 +9,29 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Brain Tumor Detection & Risk Flagging",
-    description:
-      "Extending my MRI classifier into an end-to-end pipeline that detects whether a tumor is present, then classifies it as glioma, meningioma, or pituitary tumor. Designing a review flag for tumor-free scans with features linked to elevated risk, so physicians can prioritize those patients for follow-up.",
-    result: "Capstone · In progress",
-    tech: ["pytorch", "deep-learning", "computer-vision"],
-    language: "Python",
-  },
-  {
     title: "Brain Tumor MRI Classification",
     description:
-      "Trained and evaluated a ResNet18 convolutional neural network in PyTorch on [[3,200]] MRI scans to classify them as glioma, meningioma, pituitary tumor, or no tumor. Analyzed the confusion matrix and per-class metrics to pinpoint misclassification patterns between tumor types.",
-    result: "[[95%]] test accuracy · [[3,200]] MRI scans",
-    tech: ["pytorch", "resnet18", "deep-learning", "computer-vision"],
+      "Fine-tuned a pretrained ResNet18 in PyTorch to classify brain MRIs as glioma, meningioma, pituitary tumor, or no tumor, and compared it against a CNN trained from scratch. Per-class recall showed glioma was the weakest class, with missed gliomas often labeled \"no tumor\", the costliest error in screening. I tested class-weighted fine-tuning and a two-model ensemble to fix it; neither beat the base model, so I kept ResNet18 and documented the trade-off.",
+    result: "[[95.2%]] test accuracy · [[1,600]] held-out scans · Beat CNN baseline",
+    tech: ["pytorch", "transfer-learning", "computer-vision", "model-evaluation"],
     language: "Python",
     github: "https://github.com/hanle25/Brain-Tumor-MRI-Classification",
   },
   {
     title: "Logistics Optimization Platform",
     description:
-      "Web-based logistics optimization platform built during my internship at Phat Thinh Vina (React, Flask, Neon/PostgreSQL). Bin-packing and distance-based route grouping match each order to a suitable truck by capacity, weight, and volume.",
-    result: "[[~10]] orders a day · [[70%]] faster truck assignment",
-    tech: ["react", "flask", "postgresql", "bin-packing", "route-optimization"],
-    language: "JavaScript / Python",
+      "Order-to-truck optimization tool I built and shipped during my internship at Phat Thinh Vina. Bin-packing and distance-based route grouping assign each order to a truck by capacity, weight, and volume, then apply the company's real dispatch rules: 15-ton loads go to a single customer, storage-site transfers, and off-route detection.",
+    result: "[[70%]] faster truck assignment · [[~10]] orders a day",
+    tech: ["python", "optimization", "bin-packing", "postgresql", "flask", "react"],
+    language: "Python / JavaScript",
     github: "https://github.com/hanle25/PhatThinhVina",
   },
   {
-    title: "Airport Ground Handling Simulation",
+    title: "Brain Tumor Detection & Review Flagging",
     description:
-      "Python simulation of aircraft turnarounds that processes [[15+]] concurrent flight operations with automated gate assignment. Analyzed flight performance, turnaround delays, and operational results with pandas and visualized them in Matplotlib.",
-    result: "[[15+]] concurrent flights · Automated gate assignment",
-    tech: ["numpy", "pandas", "matplotlib", "simulation"],
+      "My capstone: extending the MRI classifier into a two-stage pipeline that first detects whether a tumor is present, then classifies its type. A confidence-based review flag will send uncertain \"no tumor\" predictions to a physician, so likely-missed tumors get a second look.",
+    result: "Capstone · In progress",
+    tech: ["pytorch", "deep-learning", "computer-vision", "medical-imaging"],
     language: "Python",
-    github: "https://github.com/hanle25/Aircraft-Operations-Management-System",
   },
 ];

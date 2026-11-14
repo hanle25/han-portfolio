@@ -65,7 +65,7 @@ export default function ContactTerminal() {
                   typed: true,
                 },
                 {
-                  text: "Open to machine learning, data science, and software engineering internships. Graduating May 2027.",
+                  text: "Open to data science and machine learning internships. Graduating May 2027.",
                   className: "text-foreground",
                 },
               ]}

@@ -27,6 +27,10 @@ export default function Footer({ className = "" }: { className?: string }) {
             Email
           </a>
 
+          <a href="/photography" className="hover:text-foreground">
+            Photography
+          </a>
+
           <a
             href="https://www.linkedin.com/in/hanl25"
             target="_blank"

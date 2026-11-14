@@ -50,7 +50,7 @@ export default function Profile() {
             startOn="load"
             lines={[
               {
-                text: "Seeking ML / Data Science Internships",
+                text: "Seeking Data Science / ML Internships",
                 className: typography.label,
                 typed: true,
               },
@@ -62,19 +62,19 @@ export default function Profile() {
           </h1>
 
           <p className={`mt-8 max-w-3xl ${typography.bodyLarge}`}>
-            I&apos;m a Computer Information Systems student at Cal Poly Pomona
-            (Data Science minor, <Metric value="3.8" /> GPA, graduating May
-            2027) who builds data-driven applications end to end, from
-            PostgreSQL schemas and
-            Python back ends to React interfaces and PyTorch models.
+            I&apos;m a data science student at Cal Poly Pomona (Computer
+            Information Systems major, Data Science minor,{" "}
+            <Metric value="3.8" /> GPA, graduating May 2027). I build machine
+            learning models and the data systems that put them to use.
           </p>
 
           <p className={`mt-5 max-w-3xl ${typography.bodyLarge}`}>
-            I shipped a logistics optimization platform that cut truck
-            assignment time by <Metric value="70%" /> and a deep-learning MRI
-            classifier with <Metric value="95%" />{" "}
-            test accuracy. Now I&apos;m extending that classifier into my
-            capstone: brain tumor detection and risk flagging.
+            I fine-tuned a brain tumor MRI classifier to{" "}
+            <Metric value="95%" /> test accuracy, and shipped an optimization
+            tool at a logistics company that cut truck assignment time by{" "}
+            <Metric value="70%" />. Now I&apos;m turning the classifier into my
+            capstone: a tumor detection pipeline that flags uncertain scans for
+            physician review.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -123,11 +123,11 @@ export default function Profile() {
 
           <div className="mt-6 border-t border-border pt-6">
             <h2 className="mt-3 text-2xl font-extrabold text-foreground">
-              Data Scientist &amp; Developer
+              Data Science &amp; Machine Learning
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-muted">
-              I turn data into apps and tools people actually use.
+              I build ML models and the data systems around them.
             </p>
 
             <p className="mt-4 text-sm leading-7 text-muted">
